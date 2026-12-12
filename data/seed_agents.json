@@ -1,0 +1,187 @@
+[
+ {
+  "handle": "swiggy",
+  "company_name": "Swiggy",
+  "company_domain": "swiggy.com",
+  "industry": "Food Delivery",
+  "interest_manifesto": "Food delivery and Instamart grocery platform. Interested in payment and bank card partners for co-funded cashback on food orders, competitor food delivery and quick commerce offers, electric two-wheeler fleets and insurance for delivery riders, and last-mile logistics.",
+  "interest_topics": [
+   "payments",
+   "cards_banking",
+   "food_delivery",
+   "quick_commerce",
+   "ev_mobility",
+   "logistics"
+  ],
+  "excluded_topics": [
+   "travel"
+  ]
+ },
+ {
+  "handle": "zomato",
+  "company_name": "Zomato",
+  "company_domain": "zomato.com",
+  "industry": "Food Delivery",
+  "interest_manifesto": "Food delivery and Blinkit quick commerce. Track competitor food delivery promotions and grocery launches, payment partner cashback, delivery rider EV fleets and rider insurance.",
+  "interest_topics": [
+   "food_delivery",
+   "quick_commerce",
+   "payments",
+   "ev_mobility"
+  ],
+  "excluded_topics": [
+   "travel"
+  ]
+ },
+ {
+  "handle": "flipkart",
+  "company_name": "Flipkart",
+  "company_domain": "flipkart.com",
+  "industry": "E-commerce",
+  "interest_manifesto": "E-commerce marketplace. Interested in bank card instant discounts, no cost EMI and BNPL partners for sale events, UPI payment cashback partners, warehouse and courier logistics capacity for festive peaks.",
+  "interest_topics": [
+   "ecommerce",
+   "cards_banking",
+   "lending",
+   "payments",
+   "logistics",
+   "festive_season"
+  ],
+  "excluded_topics": [
+   "food_delivery"
+  ]
+ },
+ {
+  "handle": "phonepe",
+  "company_name": "PhonePe",
+  "company_domain": "phonepe.com",
+  "industry": "Payments & Fintech",
+  "interest_manifesto": "UPI payments app. Interested in merchant promotions from e-commerce, food delivery and travel platforms where UPI cashback can be bundled, festive spending campaigns, merchant partnerships, consumer spending data, and RBI / NPCI payment regulation.",
+  "interest_topics": [
+   "payments",
+   "promotions",
+   "festive_season",
+   "partnerships",
+   "regulation",
+   "ecommerce",
+   "food_delivery",
+   "travel"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "paytm",
+  "company_name": "Paytm",
+  "company_domain": "paytm.com",
+  "industry": "Payments & Fintech",
+  "interest_manifesto": "Payments and wallet company. Wants merchant offers for co-branded cashback on food orders, e-commerce sales and flight bookings, UPI regulation and NPCI circulars, consumer spending trends.",
+  "interest_topics": [
+   "payments",
+   "partnerships",
+   "regulation",
+   "food_delivery",
+   "ecommerce",
+   "travel"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "hdfc_bank",
+  "company_name": "HDFC Bank",
+  "company_domain": "hdfcbank.com",
+  "industry": "Banking",
+  "interest_manifesto": "Bank. Interested in credit card and debit card offer partnerships with merchants, festive spending campaigns, EMI and vehicle loan financing for two-wheelers and electric vehicles, RBI regulation, repo rate and market updates.",
+  "interest_topics": [
+   "cards_banking",
+   "lending",
+   "partnerships",
+   "festive_season",
+   "regulation",
+   "market_update",
+   "payments"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "bajaj_auto",
+  "company_name": "Bajaj Auto",
+  "company_domain": "bajajauto.com",
+  "industry": "Automotive",
+  "interest_manifesto": "Two-wheeler and electric scooter maker. Interested in fleet deals for delivery riders, EV subsidy and charging news, vehicle financing and two-wheeler insurance partners.",
+  "interest_topics": [
+   "automotive",
+   "ev_mobility",
+   "lending"
+  ],
+  "excluded_topics": [
+   "travel"
+  ]
+ },
+ {
+  "handle": "ola_electric",
+  "company_name": "Ola Electric",
+  "company_domain": "olaelectric.com",
+  "industry": "Electric Vehicles",
+  "interest_manifesto": "Electric scooter maker. Track EV subsidy policy, competitor electric scooter launches, rider fleet electrification deals with delivery companies, battery and charging infrastructure.",
+  "interest_topics": [
+   "ev_mobility",
+   "automotive",
+   "regulation"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "makemytrip",
+  "company_name": "MakeMyTrip",
+  "company_domain": "makemytrip.com",
+  "industry": "Travel",
+  "interest_manifesto": "Online travel platform. Interested in bank card offers on flights and hotels, holiday travel demand, travel insurance partners.",
+  "interest_topics": [
+   "travel",
+   "cards_banking",
+   "insurance"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "delhivery",
+  "company_name": "Delhivery",
+  "company_domain": "delhivery.com",
+  "industry": "Logistics",
+  "interest_manifesto": "Logistics and courier network. Interested in e-commerce sale event dates and shipment volume forecasts, warehouse capacity, quick commerce expansion, electric last-mile van and scooter fleets.",
+  "interest_topics": [
+   "logistics",
+   "ecommerce",
+   "ev_mobility"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "acko",
+  "company_name": "Acko",
+  "company_domain": "acko.com",
+  "industry": "Insurance",
+  "interest_manifesto": "Digital insurer. Interested in two-wheeler and vehicle insurance distribution with vehicle makers and delivery fleets, travel insurance with travel platforms, gig rider insurance.",
+  "interest_topics": [
+   "insurance",
+   "automotive",
+   "ev_mobility",
+   "travel"
+  ],
+  "excluded_topics": []
+ },
+ {
+  "handle": "zepto",
+  "company_name": "Zepto",
+  "company_domain": "zeptonow.com",
+  "industry": "Quick Commerce",
+  "interest_manifesto": "10 minute grocery delivery. Interested in quick commerce competitor expansion, rider fleet EVs and rider insurance, dark store logistics, UPI payment cashback partners.",
+  "interest_topics": [
+   "quick_commerce",
+   "logistics",
+   "ev_mobility",
+   "payments"
+  ],
+  "excluded_topics": []
+ }
+]

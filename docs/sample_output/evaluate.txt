@@ -1,0 +1,29 @@
+post                                   topics                                           notified (✓ correct, ✗ false positive) | missed
+Diwali food delivery discount          festive_season,food_delivery,partnerships,payme  phonepe✓ paytm✓ zomato✓ zepto✗ hdfc_bank✓ | -
+Festive card offer for online shoppin  cards_banking,ecommerce,festive_season,lending,  flipkart✓ | makemytrip
+Chetak electric scooter fleet program  automotive,ev_mobility,food_delivery,lending,lo  ola_electric✓ swiggy✓ delhivery✓ acko✓ zomato✓ | hdfc_bank zepto
+UPI Lite limit raised                  payments,regulation                              paytm✓ hdfc_bank✓ | -
+Christmas flight sale                  cards_banking,festive_season,partnerships,promo  hdfc_bank✓ flipkart✗ phonepe✓ | acko paytm
+Festive peak capacity                  ecommerce,festive_season,logistics               flipkart✓ phonepe✗ swiggy✗ | zepto
+Zero platform fee weekend              food_delivery,promotions                         phonepe✓ paytm✓ swiggy✓ zepto✗ | -
+Pay-per-km rider insurance             automotive,food_delivery,insurance,logistics,pa  swiggy✓ zomato✓ zepto✓ bajaj_auto✓ ola_electric✓ | delhivery
+Big Billion Days dates announced       cards_banking,ecommerce,logistics,partnerships,  swiggy✗ zomato✗ zepto✗ phonepe✓ delhivery✓ hdfc_bank✓ | paytm
+EV subsidy extended                    automotive,ev_mobility                           bajaj_auto✓ acko✓ delhivery✗ swiggy✗ | hdfc_bank
+10 minute grocery in 20 new cities     food_delivery,quick_commerce                     zomato✓ swiggy✓ delhivery✓ | -
+Q3 consumer spending update            market_update,payments,promotions                phonepe✓ hdfc_bank✓ zepto✗ flipkart✗ zomato✗ | -
+Electrifying our rider fleet           automotive,ev_mobility,food_delivery,insurance,  bajaj_auto✓ zomato✗ ola_electric✓ acko✓ zepto✗ | hdfc_bank
+New Year hotel packages                festive_season,travel                            phonepe✗ acko✓ | -
+
+COLD START  threshold=0.50  precision=0.70  recall=0.79  F1=0.74  (tp=37 fp=16 fn=10)
+  vs broadcast-to-all: precision=0.31, 154 notifications; router sent 53 (66% fewer)
+  threshold sweep:
+    0.35  P=0.56 R=0.91 F1=0.69
+    0.40  P=0.61 R=0.91 F1=0.74
+    0.45  P=0.67 R=0.85 F1=0.75
+    0.50  P=0.70 R=0.79 F1=0.74
+    0.55  P=0.74 R=0.66 F1=0.70
+    0.60  P=0.78 R=0.60 F1=0.67
+    0.65  P=0.85 R=0.49 F1=0.62
+    0.70  P=0.95 R=0.40 F1=0.57
+FEEDBACK    held-out fold, no history:    P=0.70 R=0.79 F1=0.74  notifications=53
+            after feedback on other fold: P=0.71 R=0.83 F1=0.76  notifications=55

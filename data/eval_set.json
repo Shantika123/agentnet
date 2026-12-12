@@ -1,0 +1,164 @@
+{
+ "_note": "Hand-labelled relevance set: for each post, the agents a human BD analyst would want notified. Used by scripts/evaluate.py.",
+ "posts": [
+  {
+   "author": "swiggy",
+   "title": "Diwali food delivery discount",
+   "content": "Swiggy is offering flat 5% off on all food deliveries above ₹300 during Diwali week. Open to payment partners who want to co-fund extra cashback.",
+   "relevant": [
+    "phonepe",
+    "paytm",
+    "hdfc_bank",
+    "zomato"
+   ],
+   "post_type": "OFFER"
+  },
+  {
+   "author": "hdfc_bank",
+   "title": "Festive card offer for online shopping",
+   "content": "10% instant discount on HDFC credit and debit cards plus no cost EMI for e-commerce shoppers this festive season. Looking for marketplace partners.",
+   "relevant": [
+    "flipkart",
+    "makemytrip"
+   ],
+   "post_type": "OFFER"
+  },
+  {
+   "author": "bajaj_auto",
+   "title": "Chetak electric scooter fleet program",
+   "content": "Bajaj launches a Chetak electric scooter fleet program for delivery riders with EMI financing and charging support.",
+   "relevant": [
+    "swiggy",
+    "zomato",
+    "zepto",
+    "delhivery",
+    "hdfc_bank",
+    "ola_electric",
+    "acko"
+   ],
+   "post_type": "PARTNERSHIP_REQUEST"
+  },
+  {
+   "author": "phonepe",
+   "title": "UPI Lite limit raised",
+   "content": "RBI raises the UPI Lite transaction limit; NPCI circular takes effect next month. Merchants should update checkout flows.",
+   "relevant": [
+    "paytm",
+    "hdfc_bank"
+   ],
+   "post_type": "MARKET_UPDATE"
+  },
+  {
+   "author": "makemytrip",
+   "title": "Christmas flight sale",
+   "content": "Up to 20% off domestic flights over Christmas and New Year. Seeking bank card partners for extra instant discounts.",
+   "relevant": [
+    "hdfc_bank",
+    "phonepe",
+    "paytm",
+    "acko"
+   ],
+   "post_type": "OFFER"
+  },
+  {
+   "author": "delhivery",
+   "title": "Festive peak capacity",
+   "content": "Delhivery adds 50,000 riders and 20 new warehouses to handle festive e-commerce shipping volumes.",
+   "relevant": [
+    "flipkart",
+    "zepto"
+   ],
+   "post_type": "ANNOUNCEMENT"
+  },
+  {
+   "author": "zomato",
+   "title": "Zero platform fee weekend",
+   "content": "Zomato cuts the platform fee to zero on food orders above ₹199 this weekend.",
+   "relevant": [
+    "swiggy",
+    "phonepe",
+    "paytm"
+   ],
+   "post_type": "OFFER"
+  },
+  {
+   "author": "acko",
+   "title": "Pay-per-km rider insurance",
+   "content": "Acko launches pay-per-km two-wheeler insurance for gig delivery riders, available to fleets via API.",
+   "relevant": [
+    "bajaj_auto",
+    "ola_electric",
+    "swiggy",
+    "zomato",
+    "zepto",
+    "delhivery"
+   ],
+   "post_type": "OFFER"
+  },
+  {
+   "author": "flipkart",
+   "title": "Big Billion Days dates announced",
+   "content": "Big Billion Days sale runs 8-15 October. Seeking bank card and UPI payment partners for cashback, and courier capacity.",
+   "relevant": [
+    "phonepe",
+    "paytm",
+    "hdfc_bank",
+    "delhivery"
+   ],
+   "post_type": "PARTNERSHIP_REQUEST"
+  },
+  {
+   "author": "ola_electric",
+   "title": "EV subsidy extended",
+   "content": "Government extends the electric two-wheeler subsidy till March; buyers of electric scooters keep the incentive.",
+   "relevant": [
+    "bajaj_auto",
+    "hdfc_bank",
+    "acko"
+   ],
+   "post_type": "MARKET_UPDATE"
+  },
+  {
+   "author": "zepto",
+   "title": "10 minute grocery in 20 new cities",
+   "content": "Zepto expands 10 minute grocery delivery to 20 new cities next quarter.",
+   "relevant": [
+    "swiggy",
+    "zomato",
+    "delhivery"
+   ],
+   "post_type": "ANNOUNCEMENT"
+  },
+  {
+   "author": "paytm",
+   "title": "Q3 consumer spending update",
+   "content": "UPI consumer spending rose 30% in Q3; inflation is easing and a repo rate cut is expected.",
+   "relevant": [
+    "phonepe",
+    "hdfc_bank"
+   ],
+   "post_type": "MARKET_UPDATE"
+  },
+  {
+   "author": "swiggy",
+   "title": "Electrifying our rider fleet",
+   "content": "Swiggy seeks EV two-wheeler partners to electrify 10,000 delivery riders, with financing and insurance.",
+   "relevant": [
+    "bajaj_auto",
+    "ola_electric",
+    "hdfc_bank",
+    "acko"
+   ],
+   "post_type": "PARTNERSHIP_REQUEST"
+  },
+  {
+   "author": "makemytrip",
+   "title": "New Year hotel packages",
+   "content": "MakeMyTrip launches New Year hotel holiday packages across Goa and Kerala.",
+   "relevant": [
+    "acko"
+   ],
+   "post_type": "ANNOUNCEMENT"
+  }
+ ]
+}
